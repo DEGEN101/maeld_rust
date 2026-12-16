@@ -9,6 +9,7 @@ mod custom_macros;
 mod formula;
 mod lexer;
 mod parser;
+mod tableau_graph;
 
 pub fn solve() -> Result<()> {
     let mut lexer = Lexer::new();

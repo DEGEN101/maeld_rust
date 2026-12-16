@@ -11,12 +11,11 @@ macro_rules! fml_vec {
         {
             let mut v = Vec::new();
             $(
-                v.push(boxed!($element));
+                v.push($crate::boxed!($element));
             )*
             v
         }
     };
 }
 
-pub(crate) use boxed;
-pub(crate) use fml_vec;
+pub(crate) use {boxed, fml_vec};
