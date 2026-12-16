@@ -7,9 +7,9 @@
 - [X] Parser
 
 ### 2. Tableau Graph & Solver
-- [ ] Tableau Graph Representation
-  - [ ] Nodes (State & Prestates)
-  - [ ] Node connections (single & double arrow edges)
+- [X] Tableau Graph Representation
+  - [X] Nodes (State & Prestates)
+  - [X] Node connections (single & double arrow edges)
 - [ ] Solver
   - [ ] Implement solver phases & associated rules
     - [ ] Construction
